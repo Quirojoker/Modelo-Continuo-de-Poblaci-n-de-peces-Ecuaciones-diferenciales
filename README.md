@@ -24,4 +24,3 @@ Los modelos continuos describen la tasa de cambio instantánea de la población 
 * **Python 3** y **Jupyter Notebook**
 * **NumPy** y **SciPy** (cálculo numérico y solución de EDOs)
 * **Matplotlib** (visualización de dinámicas poblacionales)
-* 
